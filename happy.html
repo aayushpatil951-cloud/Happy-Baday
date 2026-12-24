@@ -1,0 +1,623 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#870d2d">
+
+<title>Happy Birthday Harshuuu ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: #650018;
+  color: #fff5f2;
+  overflow: hidden;
+}
+
+/* BACKGROUND */
+
+.slide {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 22px 16px;
+
+  background:
+    radial-gradient(circle at top,
+    #ed718c,
+    #a71e43 52%,
+    #510016);
+
+  position: relative;
+  overflow: hidden;
+}
+
+.slide.active {
+  display: flex;
+  animation: appear .7s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CARD */
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  max-height: 90svh;
+  overflow-y: auto;
+
+  padding: 28px 20px;
+
+  border: 1px solid #ffb5c4;
+  border-radius: 28px;
+
+  background: rgba(255, 225, 225, .13);
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 10px 40px #3b000855;
+
+  position: relative;
+  z-index: 2;
+
+  scrollbar-width: thin;
+}
+
+/* TEXT */
+
+h1 {
+  color: #ffe0e6;
+  font-size: clamp(30px, 9vw, 46px);
+  margin: 15px 0;
+  text-shadow: 0 3px 12px #61001e;
+}
+
+h2 {
+  color: #ffd2dc;
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 13px 0;
+}
+
+.marathi {
+  color: #ffd0dc;
+  font-style: italic;
+  font-size: 15px;
+}
+
+.small {
+  font-size: 13px;
+  opacity: .85;
+}
+
+/* EMOJIS */
+
+.emoji {
+  font-size: 42px;
+  margin: 10px;
+}
+
+.cat {
+  font-size: 43px;
+  margin: 8px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.decor {
+  position: absolute;
+  font-size: 28px;
+  opacity: .8;
+  animation: float 4s infinite ease-in-out;
+  pointer-events: none;
+}
+
+.d1 { top: 7%; left: 8%; }
+.d2 { top: 16%; right: 8%; }
+.d3 { bottom: 12%; left: 8%; }
+.d4 { bottom: 8%; right: 8%; }
+
+@keyframes float {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* BUTTONS */
+
+button {
+  border: none;
+  border-radius: 40px;
+  padding: 15px 24px;
+  margin: 10px 5px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  background: #ffe1e7;
+  color: #9e1536;
+
+  box-shadow: 0 5px 15px #44001466;
+  transition: .2s;
+}
+
+button:active {
+  transform: scale(.94);
+}
+
+button:hover {
+  background: white;
+}
+
+.secondary {
+  background: #ad2546;
+  color: white;
+  border: 1px solid #ffd5df;
+}
+
+/* CONFETTI */
+
+.confetti {
+  position: fixed;
+  top: -35px;
+  z-index: 99;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* FINAL WISH */
+
+.last-wish {
+  display: none;
+  margin-top: 20px;
+  padding: 22px 16px;
+
+  background: rgba(255, 220, 230, 0.18);
+
+  border: 1px solid #ffc1d0;
+  border-radius: 20px;
+
+  animation: appear 1s ease;
+}
+
+.last-wish h2 {
+  color: #ffe0e8;
+}
+
+.last-wish p {
+  color: white;
+  font-size: 17px;
+}
+
+/* MOBILE */
+
+@media (max-width: 380px) {
+  .card {
+    padding: 22px 15px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  button {
+    padding: 13px 19px;
+    font-size: 14px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================================= -->
+<!-- SLIDE 1: THE SURPRISE             -->
+<!-- ================================= -->
+
+<section class="slide active" id="slide1">
+
+  <span class="decor d1">🎈</span>
+  <span class="decor d2">🐱</span>
+  <span class="decor d3">❤️</span>
+  <span class="decor d4">🎂</span>
+
+  <div class="card">
+
+    <div class="emoji">🎀💗🎀</div>
+
+    <p class="marathi">
+      Agaaa aik naaa!
+    </p>
+
+    <h1>Heyyy Puranpoli! ❤️</h1>
+
+    <p>
+      Helloooo birthday girl!!
+      Soooo, I have a little surprise
+      waiting for you.
+    </p>
+
+    <p>
+      But before thattt...
+      Can I ask you for one small gift? 🥺
+    </p>
+
+    <h2>Ek chhotusa gift deshil ka? 🎁</h2>
+
+    <p>
+      Don't worry, it's nothing expensive!
+      Just something that makes my day.
+    </p>
+
+    <p class="marathi">
+      Fakt ek god smile de naaa!
+      Tujha hasna khup special aahe! 💗
+    </p>
+
+    <div class="cat">
+      🐱 🎀 🐱
+    </div>
+
+    <button onclick="nextSlide(2)">
+      Okayyy, show me! 💌
+    </button>
+
+    <p class="small">
+      Made with lots of love ❤️
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ================================= -->
+<!-- SLIDE 2: HAPPY BIRTHDAY           -->
+<!-- ================================= -->
+
+<section class="slide" id="slide2">
+
+  <span class="decor d1">🎈</span>
+  <span class="decor d2">🎂</span>
+  <span class="decor d3">💗</span>
+  <span class="decor d4">🐱</span>
+
+  <div class="card">
+
+    <div class="emoji">🎂🎉🎈</div>
+
+    <p class="marathi">
+      Aajcha divas khup special aahe!
+    </p>
+
+    <h1>
+      HAPPY BIRTHDAY HARSHUUU!! ❤️
+    </h1>
+
+    <p>
+      Happiest birthday to one of the sweetest
+      people in my life!
+    </p>
+
+    <p>
+      May your smile never fade, your dreams
+      come true, and your life be filled with
+      endless happiness, love and success.
+    </p>
+
+    <p>
+      You deserve all the beautiful things
+      this world has to offer.
+      Keep shining and keep being YOU!
+    </p>
+
+    <p class="marathi">
+      Tu nehmi ashich hasat raha,
+      tujhi sagli swapna purna hovo,
+      ani tujhya ayushyat fakt anand asu de! 🧿
+    </p>
+
+    <div class="cat">
+      🐱💗🐱
+    </div>
+
+    <button onclick="celebrate()">
+      🎉 HAPPY BIRTHDAY!!
+    </button>
+
+    <button class="secondary" onclick="nextSlide(3)">
+      Thank You 💌
+    </button>
+
+    <p class="small">
+      Press HAPPY BIRTHDAY for a surprise!!
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ================================= -->
+<!-- SLIDE 3: FRIENDSHIP MESSAGE       -->
+<!-- ================================= -->
+
+<section class="slide" id="slide3">
+
+  <span class="decor d1">❤️</span>
+  <span class="decor d2">🐈</span>
+  <span class="decor d3">🎀</span>
+  <span class="decor d4">🌷</span>
+
+  <div class="card">
+
+    <div class="emoji">🐱💗🎂</div>
+
+    <h2>To My Good Luck Charm ✨</h2>
+
+    <p>
+      Harshuuu, honestly, I never knew that
+      someone who came into my life as just
+      a friend would become such a special
+      part of it.
+    </p>
+
+    <p>
+      Somewhere along the way, you became
+      more than just a friend. You became
+      my good luck charm, my happiness,
+      and one of those people whose presence
+      makes everything a little better.
+    </p>
+
+    <p>
+      I'm genuinely grateful that life
+      brought us together. Thank you for
+      being YOU, for all the little moments,
+      laughs and memories.
+    </p>
+
+    <p class="marathi">
+      Tu majhya ayushyat aalis ani sagla
+      thodasa ajun sundar zala.
+      Tu fakt maitrin nahi, tar majhi
+      lucky charm aahes! ❤️
+    </p>
+
+    <h2>My Wishes For You 🌷</h2>
+
+    <p>
+      I hope this new chapter brings you
+      everything your heart wishes for.
+      May you achieve every dream,
+      meet beautiful opportunities,
+      travel to your favourite places,
+      and always be surrounded by people
+      who genuinely love you.
+    </p>
+
+    <p>
+      May you always have a reason to smile,
+      courage to chase your dreams,
+      strength to overcome every difficulty
+      and countless beautiful memories.
+    </p>
+
+    <p>
+      Never stop being the crazy, cute,
+      adorable Harshu that you are.
+      Keep shining, keep smiling,
+      and never doubt how special you are.
+    </p>
+
+    <p class="marathi">
+      Tujhya ayushyat nehmi sukh, samadhan
+      ani bharpur prem asu de.
+      Ashich god ani bindass raha!
+    </p>
+
+    <h1>Love Youuu, Puranpoli! ❤️</h1>
+
+    <div class="emoji">
+      🎂🐱🎈💗🎀
+    </div>
+
+    <p class="small">
+      Once again, Happiest Birthday Harshuuu!
+      Stay blessed forever. 🧿
+    </p>
+
+
+    <!-- ONE LAST WISH BUTTON -->
+
+    <button onclick="showLastWish()">
+      💌 One Last Wish
+    </button>
+
+
+    <!-- HIDDEN FINAL MESSAGE -->
+
+    <div class="last-wish" id="lastWish">
+
+      <div class="emoji">
+        ❤️🎂🐱❤️
+      </div>
+
+      <h2>
+        One Last Thing, Harshuuu!
+      </h2>
+
+      <p>
+        Happy Birthday Harshu!! ❤️
+      </p>
+
+      <p>
+        I hope you live life long and have
+        the happiest, healthiest and most
+        beautiful life ever.
+      </p>
+
+      <p>
+        No matter where life takes us,
+        I hope our bond never breaks.
+        I hope we keep making memories,
+        laughing at stupid things and
+        staying in each other's lives.
+      </p>
+
+      <p>
+        Tu nehmi anandi raha,
+        khup mothi ho ani tuzhi sagli
+        swapna purna hovo!
+      </p>
+
+      <h2>
+        Our Bond Forever! 🧿❤️
+      </h2>
+
+      <div class="emoji">
+        🫂🎀🐈‍⬛
+      </div>
+
+      <p class="small">
+        Some friendships are forever. ❤️
+      </p>
+
+    </div>
+
+
+    <button class="secondary" onclick="nextSlide(1)">
+      Read Again ❤️
+    </button>
+
+  </div>
+</section>
+
+
+<!-- ================================= -->
+<!-- JAVASCRIPT                       -->
+<!-- ================================= -->
+
+<script>
+
+// CHANGE SLIDES
+
+function nextSlide(number) {
+
+  document.querySelectorAll('.slide').forEach(slide => {
+    slide.classList.remove('active');
+  });
+
+  document.getElementById('slide' + number)
+    .classList.add('active');
+
+  window.scrollTo(0, 0);
+
+}
+
+
+// BIRTHDAY CELEBRATION
+
+function celebrate() {
+
+  const items = [
+    '🎉',
+    '🎈',
+    '💗',
+    '✨',
+    '🎊',
+    '❤️',
+    '🌸',
+    '🐱',
+    '🎂',
+    '🥳'
+  ];
+
+  for (let i = 0; i < 85; i++) {
+
+    const piece = document.createElement('div');
+
+    piece.className = 'confetti';
+
+    piece.innerText =
+      items[Math.floor(Math.random() * items.length)];
+
+    piece.style.left =
+      Math.random() * 100 + 'vw';
+
+    piece.style.fontSize =
+      (18 + Math.random() * 22) + 'px';
+
+    piece.style.animationDuration =
+      (2 + Math.random() * 4) + 's';
+
+    piece.style.animationDelay =
+      Math.random() * 2 + 's';
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => {
+      piece.remove();
+    }, 7000);
+
+  }
+
+}
+
+
+// ONE LAST WISH
+
+function showLastWish() {
+
+  const message =
+    document.getElementById('lastWish');
+
+  message.style.display = 'block';
+
+  message.scrollIntoView({
+    behavior: 'smooth',
+    block: 'center'
+  });
+
+  celebrate();
+
+}
+
+</script>
+
+</body>
+</html>
